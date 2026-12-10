@@ -12,25 +12,29 @@ window.SHAKSDEN = {
   headline: ["Hard", "Industrial", "Underground", "Techno"],
   facts: ["Unmarked locations\nDoors 22:00 → 06:00+", "The core operators\nNo guests advertised", "Filmed in the dark\nRespect the soundsystem"],
   email: "events@shaksden.com",
-  social: [{ name: "Instagram", link: "" }, { name: "SoundCloud", link: "" }, { name: "Resident Advisor", link: "" }],
+  social: [{ name: "Instagram", link: "https://www.instagram.com/shaksden_uk/" }, { name: "SoundCloud", link: "" }, { name: "Resident Advisor", link: "" }],
+  // Operations. Each slide can set: kicker (small red label), day + month (the big number, optional), meta (line above the tags),
+  // about (paragraph on its detail page), rows (the facts on its detail page), and its moving background:
+  // forge ("heat", "pressure", "metal" or "sparks"), or video (the name of a clip in assets, e.g. "forge1"). sound: true plays the clip's own sound while its slide is in front. focus: where the action is in the clip (0 = left edge, 1 = right), so phones crop to it.
   events: [
-    { day: "14", month: "Feb 26", name: "Concrete Ritual", lineup: "VEXA · NULLBYTE · KORE", tags: ["Hard / Hypnotic", "3 Rooms", "18+"], venue: "E2 Warehouse", area: "Bethnal Green", tickets: "" },
-    { day: "07", month: "Mar 26", name: "Strobe Theory", lineup: "NULLBYTE · SHADE9 · Guest TBA", tags: ["Peak-Time / Acid", "18+"], venue: "Location on drop", area: "South-East", tickets: "" },
-    { day: "28", month: "Mar 26", name: "Den After Dark", lineup: "All Residents · b2b till close", tags: ["Marathon", "18+"], venue: "Hackney Wick", area: "E9", tickets: "" },
-    { day: "18", month: "Apr 26", name: "Subfloor", lineup: "M-PULSE · KORE · DENMOTHER", tags: ["Industrial / EBM", "18+"], venue: "TBA", area: "???", tickets: "" },
+    { kicker: "Forge Festival", day: "01", month: "First edition", name: "Forge Festival", lineup: "RAAV × SHAKSDEN present", meta: "Greatness is not found. It is forged.", tags: ["Raw", "Transformative", "Unforgettable"], tickets: "", video: "forge1", sound: true, focus: 0.18,
+      about: "A hard and industrial techno festival from RAAV and SHAKSDEN. Forging turns raw metal into something stronger through heat, pressure and precision. FORGE does the same with sound, stage and crowd: raw potential, shaped into something extraordinary.",
+      rows: { Festival: "Forge Festival", "Presented by": "RAAV × SHAKSDEN", Sound: "Hard / Industrial techno", Edition: "Inaugural" } },
+    { kicker: "Forge / Location", name: "Location Coming Soon", lineup: "Venue coming soon", tags: ["Coming soon"], tickets: "", forge: "heat",
+      about: "Where the first FORGE lands will be revealed soon. Sign up and you'll hear first.",
+      rows: { Location: "Coming soon", Venue: "Coming soon" } },
+    { kicker: "Forge / Lineup", name: "Lineup Coming Soon", lineup: "Headliners · Tickets · Stage reveal", tags: ["Coming soon"], tickets: "", forge: "sparks",
+      about: "Headliners, tickets and the stage reveal drop soon. Sign up and you'll hear first.",
+      rows: { Lineup: "Coming soon", Tickets: "Coming soon", "Stage reveal": "Coming soon" } },
   ],
-  residents: [
-    { name: "VEXA", genre: "Hard Groove", link: "" },
-    { name: "NULLBYTE", genre: "Industrial / Hypnotic", link: "" },
-    { name: "KORE", genre: "Acid / Rave", link: "" },
-    { name: "SHADE9", genre: "Electro / Breaks", link: "" },
-    { name: "M-PULSE", genre: "Peak Time / Hard", link: "" },
-    { name: "DENMOTHER", genre: "Warm-up / Deep", link: "" },
-  ],
+  // Residents are switched off for now. To bring the section back, list them here, e.g.
+  // { name: "VEXA", genre: "Hard Groove", link: "" },
+  residents: [],
+  // Recorded sets. by: who made it. link: its SoundCloud address; leave "" and the set shows Coming soon with a Notify me button.
   sets: [
-    { title: "Concrete Ritual // Closing", by: "VEXA — Live", link: "" },
-    { title: "Strobe Theory Mix 01", by: "NULLBYTE", link: "" },
-    { title: "Acid Den Sessions 03", by: "KORE", link: "" },
+    { title: "Concrete Ritual // Closing", by: "Producer TBA", link: "" },
+    { title: "Strobe Theory Mix 01", by: "Producer TBA", link: "" },
+    { title: "Acid Den Sessions 03", by: "Producer TBA", link: "" },
   ],
   footage: [
     { title: "Concrete Ritual — Recap", video: "foot1" },
